@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bootstrap project</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+</head>
+
+<body>
+  <div class="container-fluid navtop">
+    <div class="row">
+      <div class="col-md-6 navtop-info">
+        <small class="me-3"><i class="fa-solid fa-location-dot"></i> 123 Street, New York, USA</small>
+        <small><i class="fa-regular fa-clock"></i> Mon - Fri : 09.00 AM - 09.00 PM</small>
+      </div>
+      <div class="col-md-6 navtop-contact d-flex">
+        <small class="me-3"><i class="fa-solid fa-phone"></i> +12 345 6789</small>
+        <small><i class="fa-brands fa-square-facebook"></i></small>
+        <small><i class="fa-brands fa-square-twitter"></i></small>
+        <small><i class="fa-brands fa-linkedin"></i></small>
+        <small><i class="fa-brands fa-instagram"></i></small>
+      </div>
+    </div>
+  </div>
+  <nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#" style="color: green; font-size: 30px; "><i class="fa-solid fa-hippo"></i>
+        Zoofari</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-3">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#" style="color: green;">HOME</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">ABOUT</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">SERVICES</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              PAGES
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Our Animal</a></li>
+              <li><a class="dropdown-item" href="#">Membership</a></li>
+              <li><a class="dropdown-item" href="#">Visiting Hours</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">CONTACT</a>
+          </li>
+          <form>
+            <button type="submit" class="btn btn-success">Buy Ticket <i class="fa-solid fa-arrow-right"></i></button>
+          </form>
+      </div>
+    </div>
+  </nav>
+  <div class="container-fluid">
+    <div class="row">
+      <div class="col-md-6 p-0">
+        <div class="card text-white p-0 img-dark">
+          <img src="https://i.pinimg.com/1200x/5b/ec/51/5bec517004e73bd06671624194f7a531.jpg" class="card-img"
+            height="500px" alt="...">
+
+          <div class="card-img-overlay d-flex flex-column justify-content-center align-items-center">
+            <h5 class="card-title font text-center">
+              Enjoy Wonderful Day With Your family
+            </h5>
+
+            <div class="d-flex mt-5 align-items-center justify-content-center gap">
+              <button type="button" class="btnlg">read more</button>
+              <div class="typeer"><a href="#"><button type="button" class="btn btn-light"><i
+                      class="fa-solid fa-play"></i></button> Watch Video</a></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 p-0">
+        <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <img src="https://i.pinimg.com/1200x/13/73/73/137373ca88943a6a87a44cf81366abef.jpg" class="d-block w-100"
+                height="500px" alt="...">
+            </div>
+            <div class="carousel-item">
+              <img src="https://i.pinimg.com/736x/ea/2b/42/ea2b42011a2684bedd44e50629c1257f.jpg" class="d-block w-100"
+                height="500px" alt="...">
+            </div>
+            <div class="carousel-item">
+              <img src="https://i.pinimg.com/736x/9f/b8/e2/9fb8e2c245b6c5fb7369dd611639cbd9.jpg" class="d-block w-100"
+                height="500px" alt="...">
+            </div>
+          </div>
+          <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying"
+            data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying"
+            data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="container mt-5">
+    <div class="row">
+      <div class="texts col-md-6 d-flex flex-column justify-content-center gap-3">
+        <small># Welcome To Zoofari</small>
+        <h1>Why You Should Visit Zoofari Park!</h1>
+        <p>Stet no et lorem dolor et diam, amet duo ut dolore vero eos. No stet est diam rebum amet diam ipsum. Clita
+          clita labore, dolor duo nonumy clita sit at, sed sit sanctus dolor eos.</p>
+        <ul>
+          <li> <i class="fa-regular fa-circle-check"></i> Free Car Parking</li>
+          <li> <i class="fa-regular fa-circle-check"></i> Natural Environment</li>
+          <li> <i class="fa-regular fa-circle-check"></i> Professional Guide & Security</li>
+          <li> <i class="fa-regular fa-circle-check"></i> World Best Animals</li>
+        </ul>
+        <button type="submit" class="btnlg">read more</button>
+      </div>
+      <div class="col-md-6 d-flex justify-content-center gap-5">
+        <img src="https://i.pinimg.com/1200x/80/bd/1b/80bd1b3884fd3b39ccdbf8bba8d729bd.jpg" alt="clothes" height="482"
+          width="450">
+      </div>
+    </div>
+  </div>
+  <div class="container-fluid mt-5 red">
+    <div class="container">
+      <div class="row text-center g-4">
+
+        <div class="col-lg-3 col-md-6 col-12">
+          <i class="fa-solid fa-paw size"></i>
+          <h1>123456</h1>
+          <p>Total Animal</p>
+        </div>
+
+        <div class="col-lg-3 col-md-6 col-12">
+          <i class="fa-solid fa-people-group size"></i>
+          <h1>123456</h1>
+          <p>Daily Visitors</p>
+        </div>
+
+        <div class="col-lg-3 col-md-6 col-12">
+          <i class="fa-solid fa-fan size"></i>
+          <h1>123456</h1>
+          <p>Total Membership</p>
+        </div>
+
+        <div class="col-lg-3 col-md-6 col-12">
+          <i class="fa-solid fa-shield size"></i>
+          <h1>123456</h1>
+          <p>Save Wild Life</p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <div class="container mt-5">
+    <div class="row">
+      <div class="text col-md-6 d-flex flex-column justify-content-center gap-3">
+        <small># Our Services</small>
+        <h1>Special Services For Zoofari Visitors</h1>
+      </div>
+      <div class="col-md-6 box d-flex align-items-center">
+        <div class="d-flex gap-3 align-items-center">
+          <i class="fa-solid fa-mobile-screen-button phone"></i>
+          <div class="p-0 mb-0">
+            <p class="p-0 mb-0">Call for more info</p>
+            <p class="p-0 mb-0">+012 345 6789</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="container mt-5">
+    <div class="row g-4">
+
+      <div class="col-lg-3 col-md-6 col-12">
+        <div class="card h-100 text-center shadow-sm">
+          <div class="card-body">
+            <i class="fa-solid fa-square-parking icon mb-3"></i>
+            <h5 class="card-title">Car Parking</h5>
+            <p class="card-text">
+              Erat ipsum justo amet duo et elitr dolor, est duo duo eos lorem sed diam stet.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-3 col-md-6 col-12">
+        <div class="card h-100 text-center shadow-sm">
+          <div class="card-body">
+            <i class="fa-solid fa-camera icon mb-3"></i>
+            <h5 class="card-title">Animal Photos</h5>
+            <p class="card-text">
+              Erat ipsum justo amet duo et elitr dolor, est duo duo eos lorem sed diam stet.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-3 col-md-6 col-12">
+        <div class="card h-100 text-center shadow-sm">
+          <div class="card-body">
+            <i class="fa-solid fa-flag icon mb-3"></i>
+            <h5 class="card-title">Guide Services</h5>
+            <p class="card-text">
+              Erat ipsum justo amet duo et elitr dolor, est duo duo eos lorem sed diam stet.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-3 col-md-6 col-12">
+        <div class="card h-100 text-center shadow-sm">
+          <div class="card-body">
+            <i class="fa-solid fa-champagne-glasses icon mb-3"></i>
+            <h5 class="card-title">Food & Beverages</h5>
+            <p class="card-text">
+              Erat ipsum justo amet duo et elitr dolor, est duo duo eos lorem sed diam stet.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-3 col-md-6 col-12">
+        <div class="card h-100 text-center shadow-sm">
+          <div class="card-body">
+            <i class="fa-solid fa-bag-shopping icon mb-3"></i>
+            <h5 class="card-title">Shopping</h5>
+            <p class="card-text">
+              Erat ipsum justo amet duo et elitr dolor, est duo duo eos lorem sed diam stet.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-3 col-md-6 col-12">
+        <div class="card h-100 text-center shadow-sm">
+          <div class="card-body">
+            <i class="fa-solid fa-wifi icon mb-3"></i>
+            <h5 class="card-title">Free WiFi</h5>
+            <p class="card-text">
+              Erat ipsum justo amet duo et elitr dolor, est duo duo eos lorem sed diam stet.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-3 col-md-6 col-12">
+        <div class="card h-100 text-center shadow-sm">
+          <div class="card-body">
+            <i class="fa-solid fa-table-tennis-paddle-ball icon mb-3"></i>
+            <h5 class="card-title">Games Zone</h5>
+            <p class="card-text">
+              Erat ipsum justo amet duo et elitr dolor, est duo duo eos lorem sed diam stet.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-3 col-md-6 col-12">
+        <div class="card h-100 text-center shadow-sm">
+          <div class="card-body">
+            <i class="fa-solid fa-house icon mb-3"></i>
+            <h5 class="card-title">Rest House</h5>
+            <p class="card-text">
+              Erat ipsum justo amet duo et elitr dolor, est duo duo eos lorem sed diam stet.
+            </p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="container mt-5">
+    <div class="row">
+      <div class="text col-md-6 d-flex flex-column justify-content-center gap-3">
+        <small># Our Animal</small>
+        <h1>Let`s See Our Zoofari Awsome Animals</h1>
+      </div>
+      <div class="col-md-6 d-flex justify-content-end align-items-end">
+        <button type="button" class="btn btn-success btn-lg explore">Explore More Animals</button>
+      </div>
+    </div>
+  </div>
+  <div class="container mt-5">
+    <div class="d-flex">
+      <div class="col-md-4">
+        <img src="https://i.pinimg.com/736x/63/08/91/630891edd6c7fc59a5c3ec756762ac7d.jpg" class="photo" width="95%"
+          height="auto" alt="">
+        <img src="https://i.pinimg.com/1200x/b7/75/d0/b775d04befb582bec073fce277efbdc2.jpg" class="photo" width="95%"
+          height="480px" alt="">
+      </div>
+      <div class="col-md-4">
+        <img src="https://i.pinimg.com/736x/73/0c/1c/730c1cd5ce5d2ce04679ec3d09b02636.jpg" class="photo" width="95%"
+          height="500px" alt="">
+        <img src="https://i.pinimg.com/1200x/6f/32/67/6f32674e657f6a85c771870a82287413.jpg" class="photo" width="95%"
+          height="auto" alt="">
+      </div>
+      <div class="col-md-4">
+        <img src="https://i.pinimg.com/736x/c3/1c/75/c31c75673b0cf10ebf64f635ad8a38a0.jpg" class="photo" width="95%"
+          height="500px" alt="">
+        <img src="https://i.pinimg.com/1200x/1b/7a/e5/1b7ae55384dbf6fcb56a4fc4426e21df.jpg" class="photo" width="95%"
+          height="auto" alt="">
+      </div>
+    </div>
+  </div>
+  <div class="container mt-5">
+    <div class="row">
+      <div class="text col-md-6 d-flex flex-column justify-content-center gap-3">
+        <small># Membership</small>
+        <h1>You Can Be A Proud Member Of Zoofari</h1>
+      </div>
+      <div class="col-md-6 d-flex justify-content-end align-items-end">
+        <button type="button" class="btn btn-success btn-lg pricing">Special Pricing</button>
+      </div>
+    </div>
+  </div>
+  <div class="container mt-5">
+    <div class="row">
+      <div class="col-md-4">
+        <div class="card text-white img-dark">
+          <img src="https://i.pinimg.com/1200x/b7/75/d0/b775d04befb582bec073fce277efbdc2.jpg" height="500px"
+            class="card-img" alt="...">
+          <div class="card-img-overlay member">
+            <h1 class="card-title">01</h1>
+            <h4>Popular</h4>
+            <h3>$99.00</h3>
+            <p class="card-text"><i class="fa-solid fa-check right"></i> 10% discount</p>
+            <p class="card-text"><i class="fa-solid fa-check right"></i> 2 adult and 2 child</p>
+            <p class="card-text"><i class="fa-solid fa-check right"></i> Free animal exhibition</p>
+            <button type="button" class="btn btn-primary started">Get Started</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card text-white img-dark">
+          <img src="https://i.pinimg.com/736x/73/0c/1c/730c1cd5ce5d2ce04679ec3d09b02636.jpg" height="500px"
+            class="card-img" alt="...">
+          <div class="card-img-overlay member">
+            <h1 class="card-title">02</h1>
+            <h4>Standard</h4>
+            <h3>$149.00</h3>
+            <p class="card-text"><i class="fa-solid fa-check right"></i> 15% discount</p>
+            <p class="card-text"><i class="fa-solid fa-check right"></i> 4 adult and 4 child</p>
+            <p class="card-text"><i class="fa-solid fa-check right"></i> Free animal exhibition</p>
+            <button type="button" class="btn btn-primary started">Get Started</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card text-white img-dark">
+          <img src="https://i.pinimg.com/736x/c3/1c/75/c31c75673b0cf10ebf64f635ad8a38a0.jpg" height="500px"
+            class="card-img" alt="...">
+          <div class="card-img-overlay member">
+            <h1 class="card-title">03</h1>
+            <h4>Premium</h4>
+            <h3>$199.00</h3>
+            <p class="card-text"><i class="fa-solid fa-check right"></i> 20% discount</p>
+            <p class="card-text"><i class="fa-solid fa-check right"></i> 6 adult and 6 child</p>
+            <p class="card-text"><i class="fa-solid fa-check right"></i> Free animal exhibition</p>
+            <button type="button" class="btn btn-primary started">Get Started</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="container-fluid mt-5 footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-3 col-md-6 footer-h5">
+          <h5>Address</h5>
+          <p><i class="fa-solid fa-location-dot"></i> 123 Street, New York, USA</p>
+          <p><i class="fa-solid fa-phone"></i> +012 345 67890</p>
+          <p><i class="fa-solid fa-envelope"></i> info@example.com</p>
+          <div class="d-flex gap-2 mt-2">
+            <a class="btn btn-outline-light app" href="#"><i class="fa-brands fa-square-twitter"></i></a>
+            <a class="btn btn-outline-light app" href="#"><i class="fa-brands fa-square-facebook"></i></a>
+            <a class="btn btn-outline-light app" href="#"><i class="fa-brands fa-square-youtube"></i></a>
+            <a class="btn btn-outline-light app" href="#"><i class="fa-brands fa-linkedin"></i></a>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6 footer-h5">
+          <h5>Quick Links</h5>
+          <a href="#" class="footer-link">About Us</a>
+          <a href="#" class="footer-link">Contact Us</a>
+          <a href="#" class="footer-link">Our Services</a>
+          <a href="#" class="footer-link">Terms & Condition</a>
+          <a href="#" class="footer-link">Support</a>
+        </div>
+
+        <div class="col-lg-3 col-md-6 footer-h5">
+          <h5>Popular Links</h5>
+          <a href="#" class="footer-link">About Us</a>
+          <a href="#" class="footer-link">Contact Us</a>
+          <a href="#" class="footer-link">Our Services</a>
+          <a href="#" class="footer-link">Terms & Condition</a>
+          <a href="#" class="footer-link">Support</a>
+        </div>
+
+        <div class="col-lg-3 col-md-6 footer-h5">
+          <h5>Newsletter</h5>
+          <p>Dolor amet sit justo amet elitr clita ipsum elitr est.</p>
+          <div class="email d-flex mt-2">
+            <input type="text" placeholder="Your email" class="form-control">
+            <button type="button" class="btn btn-success">Sign Up</button>
+          </div>
+        </div>
+
+      </div>
+
+      <hr class="mt-4">
+
+      <div class="row align-items-center text-center text-md-start">
+        <div class="col-md-6 write">
+          <p>© Zoofari, All Right Reserved.</p>
+        </div>
+        <div class="col-md-6 methord text-md-end">
+          <p>Designed by <a href="#" class="text-white">Mansi Patel</a></p>
+          <p>Distributed by <a href="#" class="text-white">Theme Wagon</a></p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+</body>
+
+</html>
